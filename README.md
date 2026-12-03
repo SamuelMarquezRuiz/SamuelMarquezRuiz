@@ -2,67 +2,98 @@
   <strong>EN</strong> | <a href="./README.es.md">ES</a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="End-to-end engineering pipeline diagram for Samuel Márquez Ruiz: Academic ingest (AI & Big Data Specialization and DAM), REWE Digital Cologne Kafka stream processing, Karate/Java/Groovy QA assertions, and BookMatch and Seismic Monitor serving sinks" src="./assets/hero-light.svg" width="100%">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="Isometric 3D distributed systems architecture header for Samuel Márquez Ruiz" src="./assets/hero-light.svg" width="100%">
+  </picture>
+</div>
 
-### `01 // STREAM PROCESSING & QA VERIFICATION`
+### `01 // TRACK & EXPERIENCE`
 
-I build data pipelines, multiplatform applications, and automated test harnesses that verify distributed systems under real event loads. Based in **Málaga, Spain** (Spanish native, English B2/C1).
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/experience-light.svg">
+    <img alt="Career and academic milestone dashboard from 2024 to 2027" src="./assets/experience-light.svg" width="100%">
+  </picture>
+</div>
 
-| Stage                      | Context                                                        | Implementation                                                                                                                |
-| :------------------------- | :------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------- |
-| **Production Internship**  | **REWE Digital — IO Team** (Cologne, Germany · Feb–May 2026)   | Dual VET / Erasmus backend & QA automation across online orders, Click & Collect, and home delivery flows                     |
-| **Event & DB Validation**  | Real-time fulfillment streams                                  | Validated **Apache Kafka** event payloads and database state transitions using **Karate Framework**, **Java**, and **Groovy** |
-| **Current Specialization** | **AI & Big Data (Grado E)** · 2026–2027                        | Extending software foundations into analytical pipelines, machine learning workflows, and large-scale data processing         |
-| **Core Degree**            | **DAM (Higher Technician)** · CPIFP Alan Turing (Málaga, 2026) | Multiplatform application architecture across mobile, web, relational databases, and backend services                         |
+### `02 // ARCHITECTURE & TECH STACK`
 
----
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img alt="Categorized bento tech stack connected to an isometric system core" src="./assets/stack-light.svg" width="100%">
+  </picture>
+</div>
 
-### `02 // DEPENDENCY DAG — TECH STACK`
+### `03 // FEATURED PROJECTS`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dag-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-dag-light.svg">
-  <img alt="Technology dependency graph connecting Frontend & Mobile (Angular, TypeScript, Kotlin, Jetpack Compose, C#/WPF), Backend & Messaging (Node.js, Express, Prisma, Java, Groovy, Apache Kafka), QA & Infra (Karate, PostgreSQL, SQLite, Supabase, Docker, GitHub Actions, Vercel), and Data & AI (Python, Pandas, NumPy, Matplotlib, Seaborn, Streamlit, SQL, Excel, Power BI)" src="./assets/stack-dag-light.svg" width="100%">
-</picture>
+<p align="center">
+  <a href="https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-bookmatch-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-bookmatch-light.svg">
+      <img alt="BookMatch pseudo-3D project card with 4-tier isometric stack" src="./assets/project-bookmatch-light.svg" width="49.2%">
+    </picture>
+  </a>&nbsp;<a href="https://github.com/SamuelMarquezRuiz/observatorio-sismico">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-seismic-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-seismic-light.svg">
+      <img alt="Global Seismic Monitor pseudo-3D project card with isometric tectonic grid" src="./assets/project-seismic-light.svg" width="49.2%">
+    </picture>
+  </a>
+</p>
 
-<details>
-  <summary><code>Inspect full runtime inventory by layer</code></summary>
+<div align="center">
+  <a href="https://github.com/SamuelMarquezRuiz/BookMatch-Android">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-android-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-android-light.svg">
+      <img alt="BookMatch Android native Kotlin companion repository card" src="./assets/project-android-light.svg" width="100%">
+    </picture>
+  </a>
+</div>
 
-- **Data & AI:** `Python` (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`, `Streamlit`), `SQL`, `Excel`, `Power BI`
-- **Backend, Messaging & QA:** `Node.js` (`Express`, `Prisma`), `Java`, `Groovy`, `Apache Kafka`, `Karate Framework`, `PostgreSQL`, `SQLite`, `Supabase`
-- **Frontend & Mobile:** `Angular`, `TypeScript`, `Kotlin`, `Jetpack Compose`, `C# / WPF`
-- **Workflow & Infra:** `Git`, `GitHub Actions`, `Docker`, `Vercel`, `Linux / macOS`
+### `04 // LIVE TELEMETRY`
 
-</details>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg">
+    <img alt="Live engineering telemetry terminal and runtime stack distribution" src="./assets/telemetry-light.svg" width="100%">
+  </picture>
+</div>
 
----
+### `05 // CONNECT`
 
-### `03 // PRODUCTION SINKS`
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
-  <img alt="System topologies for BookMatch (Kotlin/Jetpack Compose, Angular, Node.js/Express/Prisma, PostgreSQL, Power BI) and Global Seismic Monitoring Web App (Angular with Tectonic Dark UI and configurable open-source map layers)" src="./assets/projects-light.svg" width="100%">
-</picture>
-
-| Sink                                              | Repository                                                                                                                                               | Stack                                                                                       |
-| :------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------ |
-| **`SINK_01` · BookMatch**                         | [Web & API](https://github.com/Sergiibut05/BookMatch-Proyecto-Intermodular) · [Android (Kotlin)](https://github.com/SamuelMarquezRuiz/BookMatch-Android) | `Kotlin` · `Jetpack Compose` · `Angular` · `Node.js` · `Prisma` · `PostgreSQL` · `Power BI` |
-| **`SINK_02` · Global Seismic Monitoring Web App** | [SamuelMarquezRuiz/observatorio-sismico](https://github.com/SamuelMarquezRuiz/observatorio-sismico)                                                      | `Angular` · `TypeScript` · `Tectonic Dark UI` · `Open-Source Map Layers`                    |
-
----
-
-### `04 // ENDPOINTS`
-
-```text
-GET   github.com/SamuelMarquezRuiz                         -> Source repositories & workflows
-GET   linkedin.com/in/samuel-márquez-ruiz-a21914311        -> Experience & international track
-GET   ./docs/CV.pdf                                        -> Curriculum Vitae (PDF)
-MAIL  samuelmarquez588@gmail.com                           -> Data / Fullstack / QA inquiries
-```
-
-[Open GitHub](https://github.com/SamuelMarquezRuiz) · [Open LinkedIn](https://www.linkedin.com/in/samuel-m%C3%A1rquez-ruiz-a21914311) · [Download CV](./docs/CV.pdf) · [Send Email](mailto:samuelmarquez588@gmail.com)
+<p align="center">
+  <a href="https://github.com/SamuelMarquezRuiz">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-github-light.svg">
+      <img alt="GitHub — @SamuelMarquezRuiz" src="./assets/btn-github-light.svg" width="24.2%">
+    </picture>
+  </a>&nbsp;<a href="https://www.linkedin.com/in/samuel-m%C3%A1rquez-ruiz-a21914311">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg">
+      <img alt="LinkedIn — samuel-marquez-ruiz" src="./assets/btn-linkedin-light.svg" width="24.2%">
+    </picture>
+  </a>&nbsp;<a href="./docs/CV.pdf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cv-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-cv-light.svg">
+      <img alt="Download CV (PDF)" src="./assets/btn-cv-light.svg" width="24.2%">
+    </picture>
+  </a>&nbsp;<a href="mailto:samuelmarquez588@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg">
+      <img alt="Send Email" src="./assets/btn-email-light.svg" width="24.2%">
+    </picture>
+  </a>
+</p>

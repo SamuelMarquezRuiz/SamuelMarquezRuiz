@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="62" viewBox="0 0 210 62" role="img" aria-label="Download CV — ./docs/CV.pdf">
+  <title>Download CV — ./docs/CV.pdf</title>
+  <style><![CDATA[
+    @keyframes floatA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes floatC {
+      0%, 100% { transform: translateY(-2px); }
+      50% { transform: translateY(3px); }
+    }
+    @keyframes floatD {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes shadowPulse {
+      0%, 100% { opacity: 0.42; }
+      50% { opacity: 0.22; }
+    }
+    @keyframes conduitFlow {
+      from { stroke-dashoffset: 100; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes ledPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.32; }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes barPulse {
+      0%, 100% { transform: scaleY(0.55); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes rippleRing {
+      0% { transform: scale(0.35); opacity: 0.85; }
+      100% { transform: scale(2.1); opacity: 0; }
+    }
+    @keyframes sheenSweep {
+      0% { transform: translateX(-120px); }
+      60%, 100% { transform: translateX(360px); }
+    }
+    .float-a { animation: floatA 4.6s ease-in-out infinite; }
+    .float-b { animation: floatB 5.2s ease-in-out infinite; animation-delay: 0.6s; }
+    .float-c { animation: floatC 4.8s ease-in-out infinite; animation-delay: 1.1s; }
+    .float-d { animation: floatD 5.6s ease-in-out infinite; animation-delay: 0.3s; }
+    .shadow-pulse { animation: shadowPulse 4.6s ease-in-out infinite; }
+    .conduit-pulse { animation: conduitFlow 2.6s linear infinite; }
+    .conduit-pulse-slow { animation: conduitFlow 3.4s linear infinite; }
+    .led-pulse { animation: ledPulse 2.2s ease-in-out infinite; }
+    .led-fast { animation: ledPulse 1.3s ease-in-out infinite; }
+    .cursor-blink { animation: cursorBlink 1.05s step-end infinite; }
+    .bar-pulse {
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+      animation: barPulse 2.1s ease-in-out infinite;
+    }
+    .ripple-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: rippleRing 2.6s ease-out infinite;
+    }
+    .ripple-ring-delay {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: rippleRing 2.6s ease-out infinite;
+      animation-delay: 1.3s;
+    }
+    .sheen-sweep { animation: sheenSweep 5.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .float-a, .float-b, .float-c, .float-d, .shadow-pulse,
+      .conduit-pulse, .conduit-pulse-slow, .led-pulse, .led-fast,
+      .cursor-blink, .bar-pulse, .ripple-ring, .ripple-ring-delay,
+      .sheen-sweep {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+  <defs>
+    <clipPath id="dock-clip"><rect x="1" y="1" width="208" height="57" rx="10"/></clipPath>
+    <pattern id="dock-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#162238" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="dock-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="206" height="57" rx="11" fill="#050810"/>
+  <rect x="0.5" y="0.5" width="209" height="57" rx="11" fill="#0E1525" stroke="#23324D" stroke-width="1.1"/>
+  <g clip-path="url(#dock-clip)">
+    <rect x="1" y="1" width="208" height="57" fill="url(#dock-grid)"/>
+    <rect x="1" y="1" width="208" height="3" fill="#10B981"/>
+    <rect x="0" y="0" width="48" height="62" fill="url(#dock-sheen)" class="sheen-sweep"/>
+  </g>
+  <rect x="12" y="14" width="32" height="32" rx="8" fill="#072B21" stroke="#10B981" stroke-width="0.8"/>
+  <g transform="translate(20, 22)" fill="#10B981"><path d="M3 1.5A1.5 1.5 0 0 1 4.5 0h5.586a1.5 1.5 0 0 1 1.06.44l2.415 2.414a1.5 1.5 0 0 1 .439 1.06V14.5A1.5 1.5 0 0 1 12.5 16h-8A1.5 1.5 0 0 1 3 14.5v-13zm2 4.5v1.3h6V6H5zm0 3v1.3h6V9H5zm0 3v1.3h4V12H5z"/></g>
+  <text x="54" y="27" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F1F5F9">Download CV</text>
+  <text x="54" y="42.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" fill="#64748B">./docs/CV.pdf</text>
+  <circle cx="197" cy="16" r="2.8" fill="#10B981" class="led-pulse"/>
+</svg>
