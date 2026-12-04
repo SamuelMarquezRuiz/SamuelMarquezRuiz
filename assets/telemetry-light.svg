@@ -137,7 +137,7 @@
   <rect x="474" y="54" width="380" height="232" rx="11" fill="#FFFFFF" stroke="#CBD5E1"/>
   <text x="492" y="76" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0284C7">RUNTIME TELEMETRY // STACK SHARE</text>
   <rect x="768" y="62" width="70" height="18" rx="5" fill="#E0F2FE" stroke="#0284C7" stroke-width="0.9"/>
-  <text x="803" y="74" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#0284C7">SNAPSHOT</text>
+  <text x="803" y="74" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#0284C7">LIVE SYNC</text>
   <rect x="492" y="103" width="6.5" height="11" rx="1.5" fill="#0284C7" opacity="0.88" class="bar-pulse" style="animation-delay:0.00s"/>
   <rect x="503" y="98" width="6.5" height="16" rx="1.5" fill="#7C3AED" opacity="0.88" class="bar-pulse" style="animation-delay:0.14s"/>
   <rect x="514" y="101" width="6.5" height="13" rx="1.5" fill="#D97706" opacity="0.88" class="bar-pulse" style="animation-delay:0.28s"/>
@@ -151,30 +151,30 @@
   <rect x="602" y="88" width="6.5" height="26" rx="1.5" fill="#D97706" opacity="0.88" class="bar-pulse" style="animation-delay:1.40s"/>
   <rect x="613" y="94" width="6.5" height="20" rx="1.5" fill="#059669" opacity="0.88" class="bar-pulse" style="animation-delay:1.54s"/>
   <text x="646" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#64748B">REPOS</text>
-  <text x="646" y="115" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#0F172A">12</text>
+  <text x="646" y="115" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#0F172A">26</text>
   <text x="708" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#64748B">STARS</text>
-  <text x="708" y="115" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#D97706">14</text>
+  <text x="708" y="115" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#D97706">3</text>
   <text x="772" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#64748B">SYNC</text>
-  <text x="772" y="115" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#059669">2026-12-03</text>
+  <text x="772" y="115" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#059669">2026-12-04</text>
   <line x1="492" y1="129" x2="836" y2="129" stroke="#E2E8F0"/>
-  <text x="492" y="157" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#0F172A">Python</text>
+  <text x="492" y="157" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#0F172A">HTML</text>
   <rect x="590" y="148" width="216" height="10" rx="5" fill="#F1F5F9"/>
-  <rect x="590" y="148" width="69" height="10" rx="5" fill="#0284C7" opacity="0.92"/>
-  <text x="836" y="157" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#0284C7">32%</text>
-  <text x="492" y="185" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#0F172A">TypeScript</text>
+  <rect x="590" y="148" width="184" height="10" rx="5" fill="#0284C7" opacity="0.92"/>
+  <text x="836" y="157" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#0284C7">85%</text>
+  <text x="492" y="185" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#0F172A">Java</text>
   <rect x="590" y="176" width="216" height="10" rx="5" fill="#F1F5F9"/>
-  <rect x="590" y="176" width="54" height="10" rx="5" fill="#7C3AED" opacity="0.92"/>
-  <text x="836" y="185" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#7C3AED">25%</text>
-  <text x="492" y="213" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#0F172A">Java / Groovy</text>
+  <rect x="590" y="176" width="17" height="10" rx="5" fill="#7C3AED" opacity="0.92"/>
+  <text x="836" y="185" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#7C3AED">8%</text>
+  <text x="492" y="213" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#0F172A">Kotlin</text>
   <rect x="590" y="204" width="216" height="10" rx="5" fill="#F1F5F9"/>
-  <rect x="590" y="204" width="43" height="10" rx="5" fill="#D97706" opacity="0.92"/>
-  <text x="836" y="213" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#D97706">20%</text>
-  <text x="492" y="241" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#0F172A">Kotlin</text>
+  <rect x="590" y="204" width="14" height="10" rx="5" fill="#D97706" opacity="0.92"/>
+  <text x="836" y="213" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#D97706">4%</text>
+  <text x="492" y="241" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#0F172A">Jupyter Notebook</text>
   <rect x="590" y="232" width="216" height="10" rx="5" fill="#F1F5F9"/>
-  <rect x="590" y="232" width="30" height="10" rx="5" fill="#059669" opacity="0.92"/>
-  <text x="836" y="241" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#059669">14%</text>
-  <text x="492" y="269" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#0F172A">SQL</text>
+  <rect x="590" y="232" width="14" height="10" rx="5" fill="#059669" opacity="0.92"/>
+  <text x="836" y="241" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#059669">4%</text>
+  <text x="492" y="269" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#0F172A">TypeScript</text>
   <rect x="590" y="260" width="216" height="10" rx="5" fill="#F1F5F9"/>
-  <rect x="590" y="260" width="19" height="10" rx="5" fill="#0284C7" opacity="0.92"/>
-  <text x="836" y="269" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#0284C7">9%</text>
+  <rect x="590" y="260" width="14" height="10" rx="5" fill="#0284C7" opacity="0.92"/>
+  <text x="836" y="269" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#0284C7">4%</text>
 </svg>
