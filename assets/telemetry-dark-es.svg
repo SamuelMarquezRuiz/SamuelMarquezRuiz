@@ -155,16 +155,16 @@
   <text x="708" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#64748B">ESTRELLAS</text>
   <text x="708" y="115" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#F59E0B">3</text>
   <text x="772" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#64748B">SYNC</text>
-  <text x="772" y="115" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#10B981">2026-12-07</text>
+  <text x="772" y="115" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#10B981">2026-12-08</text>
   <line x1="492" y1="129" x2="836" y2="129" stroke="#1A253B"/>
   <text x="492" y="157" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#F1F5F9">HTML</text>
   <rect x="590" y="148" width="216" height="10" rx="5" fill="#151F35"/>
-  <rect x="590" y="148" width="158" height="10" rx="5" fill="#38BDF8" opacity="0.92"/>
-  <text x="836" y="157" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#38BDF8">73%</text>
+  <rect x="590" y="148" width="162" height="10" rx="5" fill="#38BDF8" opacity="0.92"/>
+  <text x="836" y="157" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#38BDF8">75%</text>
   <text x="492" y="185" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#F1F5F9">Jupyter Notebook</text>
   <rect x="590" y="176" width="216" height="10" rx="5" fill="#151F35"/>
-  <rect x="590" y="176" width="30" height="10" rx="5" fill="#A78BFA" opacity="0.92"/>
-  <text x="836" y="185" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#A78BFA">14%</text>
+  <rect x="590" y="176" width="28" height="10" rx="5" fill="#A78BFA" opacity="0.92"/>
+  <text x="836" y="185" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" font-weight="700" fill="#A78BFA">13%</text>
   <text x="492" y="213" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#F1F5F9">Java</text>
   <rect x="590" y="204" width="216" height="10" rx="5" fill="#151F35"/>
   <rect x="590" y="204" width="15" height="10" rx="5" fill="#F59E0B" opacity="0.92"/>
